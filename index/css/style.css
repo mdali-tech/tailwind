@@ -1,0 +1,35 @@
+/*All Common css start here*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+ol,ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+/*All Common css end here*/
+#headerPart{
+    padding: 48px 0;
+    background-color: #222891;
+}
+.container{
+    padding: 20px 0;
+    width: 1320px;
+    margin: 0 auto;
+}
+.headerContaint{
+    display: flex;
+    justify-content: space-between;
+}
+.manus ul{
+    display: flex;
+    gap: 48px;
+}
+.manus ul li a{
+    font-weight: 400px;
+    font-size: 18px;
+    color: aliceblue;
+}
