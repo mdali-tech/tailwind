@@ -130,4 +130,95 @@ a{
     margin-top: 26px;
     margin-left: 30px;
 }
-/* ----About-part--End-- */
+/* ----My Recent Work-part--Start-- */
+#recentWork{
+background-color: #222831;
+}
+.recentWork h2{
+width: 540px;
+height: 96px;
+color: white;
+font-weight: 700px;
+font-style:bold;
+font-size: 64px;
+line-height: 100%;
+}
+.manus ul li a{
+    width: 482px;
+    height: 47px;
+    gap: 16px;
+}
+.frontimg{
+    display: flex;
+    margin-top: 40px;
+}
+.recentworkleft{
+    background-color: #222831;
+    width: 368px;
+    height: 280px;
+    border-radius: 16px;
+}
+.recentworkmiddle{
+    background-color: #222831;
+    width: 368px;
+    height: 280px;
+    border-radius: 16px;
+}
+.recentworkright{
+    background-color: #222831;
+    width: 368px;
+    height: 280px;
+    border-radius: 16px;
+}
+/* ----My Recent Work-part--End-- */
+/* ----Contact Part Start-- */
+#ContactPart{
+    background-color: #222831;
+    padding: 258px 0;
+}
+.contactLeft img{
+    margin-left: 206px;
+}
+.contactLeft h2{
+color: white;
+font-weight: 700px;
+font-style:bold;
+font-size: 64px;
+line-height: 100%;
+width: 600px;
+line-height: 80px;
+}
+.contactLeft{
+position: relative;
+}
+.contactvactor{
+position: absolute;
+top: 0;
+left: -50px;
+}   
+.contactContent{
+    display: flex;
+}
+.contactflex{
+    display: flex;
+}
+.form label{
+    color: white;
+}
+.contactflex .name input,
+.email input{
+    width: 288px;
+    background-color: #393e46;
+    opacity: 50%;
+    padding: 16px 0 16px 24px;
+    border: none;
+    border-radius: 16px;
+    color: white;
+}
+.contactflex .name label,
+.email label{
+    font-weight: 700px;
+    font-size: 16px;
+    color: white;
+}
+/* ----Contact Part End-- */
